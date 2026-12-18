@@ -1,0 +1,32 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Build outputs
+build/
+dist/
+installer_output/
+*.spec.bak
+
+# PyInstaller / packaging temporary files
+*.manifest
+*.toc
+warn-*.txt
+xref-*.html
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

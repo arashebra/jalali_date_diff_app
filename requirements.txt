@@ -1,0 +1,4 @@
+# Runtime dependencies and the tool used to build the Windows executable.
+openpyxl>=3.1,<4
+jdatetime>=5,<6
+pyinstaller>=6,<7
