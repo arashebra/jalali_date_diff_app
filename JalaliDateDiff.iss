@@ -1,4 +1,3 @@
-\
 #define MyAppName "JalaliDateDiff"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "JalaliDateDiff"

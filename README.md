@@ -1,5 +1,8 @@
 # JalaliDateDiff
 
+### برای دانلود برنامه روی لینک زیر کلیک کنید
+[دانلود برنامه](https://github.com/arashebra/jalali_date_diff_app/releases/download/v1.0.0/JalaliDateDiff-Setup.exe)
+
 **JalaliDateDiff** یک برنامه دسکتاپ ویندوزی برای محاسبه اختلاف تعداد روز بین تاریخ‌های شمسی موجود در فایل Excel و یک تاریخ مرجع است.
 
 - رابط کاربری گرافیکی با Tkinter
